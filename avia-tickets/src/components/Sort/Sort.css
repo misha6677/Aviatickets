@@ -1,0 +1,21 @@
+.sort-container {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.sort-container h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.sort-option {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.sort-option input {
+  margin-right: 8px;
+}

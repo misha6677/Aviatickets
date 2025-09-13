@@ -1,0 +1,57 @@
+.ticket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ticket-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #fff;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.ticket-price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2196F3;
+}
+
+.ticket-company {
+  font-size: 14px;
+  color: #666;
+}
+
+.ticket-details {
+  display: flex;
+}
+
+.ticket-route {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+
+.route-segment {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.route-label {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+}
+
+.route-time, .route-duration, .route-connections {
+  font-size: 14px;
+  color: #333;
+}

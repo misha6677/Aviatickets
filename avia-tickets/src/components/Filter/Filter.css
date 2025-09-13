@@ -1,0 +1,25 @@
+.filter-container {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.filter-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.filter-option {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.filter-option input {
+  margin-right: 8px;
+}
