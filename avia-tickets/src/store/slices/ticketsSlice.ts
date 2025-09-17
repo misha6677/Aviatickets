@@ -1,6 +1,7 @@
-import { createAsyncThunk, createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { Ticket } from "../../types";
+import { createAsyncThunk, createSlice, type PayloadAction } from '@reduxjs/toolkit';
+
 import { mockTickets } from '../../data/mockTickets';
+import type { Ticket } from "../../types";
 
 export const fetchTickets = createAsyncThunk(
   'tickets/fetchTickets',

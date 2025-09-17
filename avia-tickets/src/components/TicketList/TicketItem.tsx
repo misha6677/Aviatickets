@@ -1,6 +1,8 @@
 import React from 'react';
-import { Ticket } from "../../types";
+
 import './TicketList.css';
+import type { Ticket } from "../../types";
+
 
 interface TicketItemProps {
   ticket: Ticket;
